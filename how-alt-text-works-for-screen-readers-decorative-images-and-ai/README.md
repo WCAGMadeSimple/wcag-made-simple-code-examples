@@ -26,11 +26,11 @@ This example has been tested with:
 
 ## What's in This Example
 
-- `index.html` – A single page listing all five alt text implementations, designed to be explored with a screen reader and the Firefox Accessibility Tree
+- `alt-text.html` – A single page listing all five alt text implementations, designed to be explored with a screen reader and the Firefox Accessibility Tree
 
 ## How to Use
 
-1. Open `index.html` in your browser
+1. Open `alt-text.html` in your browser
 2. Use a screen reader (e.g. VoiceOver, NVDA) to hear how each implementation is announced
 3. Open the Accessibility panel in Firefox DevTools to inspect how each element appears in the accessibility tree. Empty alt text is shown as empty text nodes, which helps explain why some implementations still get read out
 
