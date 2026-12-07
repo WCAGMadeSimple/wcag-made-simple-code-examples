@@ -25,6 +25,8 @@ because of a VoiceOver-specific quirk, it is called out below.
 Both demos use the same component names and property names, so they diff cleanly
 against each other.
 
+`index.html` is the landing page for the [live demo](https://examples.wcagmadesimple.com/accessible-load-more-pattern/). It isn't part of the example.
+
 ## How to Use
 
 1. Open `accessible-load-more-pattern.html` in your browser

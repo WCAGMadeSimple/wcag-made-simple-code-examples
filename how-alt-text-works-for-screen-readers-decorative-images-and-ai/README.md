@@ -28,6 +28,8 @@ This example has been tested with:
 
 - `alt-text.html` – A single page listing all five alt text implementations, designed to be explored with a screen reader and the Firefox Accessibility Tree
 
+`index.html` is the landing page for the [live demo](https://examples.wcagmadesimple.com/how-alt-text-works-for-screen-readers-decorative-images-and-ai/). It isn't part of the example.
+
 ## How to Use
 
 1. Open `alt-text.html` in your browser

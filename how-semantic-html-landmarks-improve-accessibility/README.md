@@ -28,6 +28,8 @@ Screen reader users can jump between these regions, which greatly improves the b
 - `with-landmarks.html` – A simple page using semantic landmarks for header, nav, main, aside, and footer  
 - `without-landmarks.html` – A non-semantic version for comparison
 
+`index.html` is the landing page for the [live demo](https://examples.wcagmadesimple.com/how-semantic-html-landmarks-improve-accessibility/). It isn't part of the example.
+
 ## How to Use
 
 1. Open `with-landmarks.html` in your browser

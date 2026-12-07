@@ -35,9 +35,13 @@ Inside each folder, you’ll typically find:
 - `README.md` – notes and context
 - Optional CSS/JS if needed
 
+Each folder also has an `index.html`. It's the landing page for that example on the [live site](https://examples.wcagmadesimple.com), not part of the example itself.
+
 ## 🚀 Getting Started
 
-Clone the repo and open any example in your browser:
+Try any example live at [examples.wcagmadesimple.com](https://examples.wcagmadesimple.com), no download needed.
+
+Or clone the repo and open any example in your browser:
 
 ```bash
 git clone https://github.com/WCAGMadeSimple/wcag-made-simple-code-examples.git

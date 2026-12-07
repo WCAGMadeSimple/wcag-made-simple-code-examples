@@ -35,6 +35,8 @@ This example has been tested with:
 
 - `strong-vs-bold-italic-vs-emphasis.html` – A single page listing all three approaches for both bold and italic, designed to be explored with a screen reader and the Firefox Accessibility Tree
 
+`index.html` is the landing page for the [live demo](https://examples.wcagmadesimple.com/understanding-strong-vs-bold-and-emphasis-vs-italic/). It isn't part of the example.
+
 ## How to Use
 
 1. Open `strong-vs-bold-italic-vs-emphasis.html` in your browser
